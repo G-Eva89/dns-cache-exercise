@@ -1,0 +1,17 @@
+[project]
+name = "dns-cache"
+version = "0.1.0"
+description = "In-memory DNS cache and FQDN/IP lookup engine"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
